@@ -1,6 +1,6 @@
 <div align="center">
   <p align="right"><a href="https://github.com/samuel-franco/samuel-franco/blob/main/README.light.md"><img alt="Alternar para tema Claro" src="./profile/cards/theme-light-active-light.svg" width="15%"></a> <a href="https://github.com/samuel-franco/samuel-franco/blob/main/README.dark.md"><img alt="Alternar para tema Escuro" src="./profile/cards/theme-dark-idle-light.svg" width="15%"></a> <a href="https://github.com/samuel-franco"><img alt="Alternar para tema Auto" src="./profile/cards/theme-auto-idle-light.svg" width="15%"></a></p>
-  <img alt="Samuel Franco — Desenvolvedor Back-End, Teresina, Brasil" src="./profile/cards/header-light.svg" width="100%">
+  <img alt="Samuel Franco — Desenvolvedor Java Back-End, Teresina, Brasil" src="./profile/cards/header-light.svg" width="100%">
   <br><br>
   <img alt="Sobre Samuel Franco em formato git log" src="./profile/cards/about-light.svg" width="100%">
   <br><br>
