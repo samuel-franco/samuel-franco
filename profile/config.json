@@ -1,0 +1,75 @@
+{
+  "username": "samuel-franco",
+  "name": "Samuel Franco",
+  "headerName": "SAMUEL FRANCO",
+  "role": "Desenvolvedor Back-End",
+  "location": "Teresina, Brasil",
+  "avatar": {
+    "file": "profile/avatar.jpg",
+    "rotate": 0,
+    "crop": null,
+    "backgroundCutoff": 0.84,
+    "portraitMask": true
+  },
+  "about": [
+    {
+      "message": "Atualmente estou trabalhando na criação de uma plataforma chamada de Apoia+ com o objetivo de ajudar pessoas necessitadas. O projeto é uma parceria do programa de empregabilidade da Recode, o Recode Reconecta em parceria com o Instituto Localiza",
+      "date": "atual"
+    },
+    {
+      "message": "Como se trata de uma plataforma FullStack, estou construindo do zero o Front-End e o Back-End do projeto",
+      "date": "anterior"
+    }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "java" },
+    { "name": "SpringBoot", "icon": "siSpringboot" },
+    { "name": "MySQL", "icon": "siMysql" },
+    { "name": "GIT", "icon": "siGit" },
+    { "name": "React JS", "icon": "siReact" },
+    { "name": "TypeScript", "icon": "siTypescript" }
+  ],
+  "projects": [
+    {
+      "name": "Apoia-Backend",
+      "url": "https://github.com/samuel-franco/Apoia-Backend",
+      "description": "Apoia+ — Plataforma de Assistência Social",
+      "language": "Java",
+      "tags": ["#Java", "#Springboot", "#ReactJS", "#JavaScript"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/samuel.fisica/",
+      "handle": "@samuel.fisica",
+      "icon": "siInstagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/samuel-franco",
+      "handle": "@samuel-franco",
+      "icon": "siGithub"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#F1E2DD", "#F7D3CC", "#F3ABA1", "#EB7A71", "#E1141A", "#9A0B10", "#4A0609"],
+      "languages": ["#E1141A", "#9A0B10", "#F08A80", "#5C070B", "#F7C6BF", "#C41E24", "#D46A63"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#24100F", "#3D0A0D", "#680E14", "#A1141A", "#E1141A", "#FF5A5E", "#FFA7A2"],
+      "languages": ["#E1141A", "#FF5A5E", "#9A1218", "#FF9E99", "#5A0D12", "#C9242B", "#D97570"]
+    }
+  }
+}
